@@ -58,13 +58,13 @@ return (
 
           <div className="col-md-6">
             <label>Department</label>
-            <input
-              type="text"
-              className="form-control"
-              name="dept"
-              value={input.dept}
-              onChange={inputHandler}
-            />
+            <select name="dept" id="" className="form-control" value={input.dept} onChange={inputHandler}>
+                <option value="">--SELECT--</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+                <option value="IMCA">IMCA</option>
+            </select>
+            
           </div>
 
           <div className="col-md-6">
