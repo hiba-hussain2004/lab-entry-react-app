@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import EntryNavigation from './EntryNavigation'
 
 const ViewEntry = () => {
     const [data,changeData]=useState([])
@@ -21,6 +22,7 @@ const ViewEntry = () => {
 
   return (
     <div>
+        <EntryNavigation/>
         <div className="container mt-4">
       <h2 className="text-center mb-4">View Lab Entry</h2>
 

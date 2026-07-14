@@ -1,5 +1,6 @@
 import axios from 'axios';
 import React, { useState } from 'react'
+import EntryNavigation from './EntryNavigation';
 
 const AddEntry = () => {
     const [input, setInput] = useState({
@@ -36,13 +37,12 @@ const readValues = () => {
 }
 return (
     <div>
-
+        <EntryNavigation/>
         <div className="container mt-4">
       <div className="card shadow p-4">
         <h2 className="text-center mb-4">Add Lab Entry</h2>
 
-        {message && <div className="alert alert-success">{message}</div>}
-        {error && <div className="alert alert-danger">{error}</div>}
+        
 
         <div className="row g-3">
           <div className="col-md-6">
@@ -107,7 +107,7 @@ return (
          
 
           <div className="col-md-6">
-            <label>Login IN Time</label>
+            <label>Login Time</label>
             <input
               type="text"
               className="form-control"
@@ -117,7 +117,7 @@ return (
             />
           </div>
           <div className="col-md-6">
-            <label>Login OUT Time</label>
+            <label>Logout Time</label>
             <input
               type="text"
               className="form-control"
